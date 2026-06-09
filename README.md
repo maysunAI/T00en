@@ -89,14 +89,11 @@ T00/
 
 ## Projects
 
-| Project | Path | Status |
-|---------|------|--------|
-| PJ14_email_agent | F:\T00\PJ14_email_agent | In development (email-driven tasks) |
-| PJ20_dementia_app | F:\T00\PJ20_dementia_app | MVP complete (Japanese dementia app) |
-| PJ26_md_reader | F:\T00\PJ26_md_reader | In development (MD reader + editor) |
-| PJ28_ai_agent | F:\T00\PJ28_ai_agent | In development (AI Agent L2) |
-| PJ29_ai_card | F:\T00\PJ29_ai_card | In development (AI card generator) |
-| PJ90_myai | F:\T00\PJ90_myai | In development (Personal AI assistant) |
+| Project | Description | Status |
+|---------|-------------|--------|
+| PJ26_md_reader | MD reader + editor + HTML exporter | In development |
+| PJ28_ai_agent | AI Agent framework (L2 API) | In development |
+| PJ29_ai_card | AI business card generator | In development |
 
 ---
 
